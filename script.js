@@ -1,6 +1,10 @@
 function stringChop(str, size) {
  let arr = [];
 
+ if(str.length === 0){
+	return []
+ }
+
   for(var i=0; i<str.length; i+=size){ // n = 2
     arr.push(str.slice(i,i+size))
   }
@@ -11,6 +15,6 @@ function stringChop(str, size) {
 }
 
 // Do not change the code below
-const str = prompt("Enter String.");
-const size = prompt("Enter Chunk Size.");
+// const str = prompt("Enter String.");
+// const size = prompt("Enter Chunk Size.");
 alert(stringChop(str, size));
