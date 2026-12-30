@@ -1,9 +1,9 @@
 function stringChop(str, size) {
  let arr = [];
 
- if(str.length === 0){
-	return []
- }
+  if (str === null || str === "") {
+        return null;
+    }
 
   for(var i=0; i<str.length; i+=size){ // n = 2
     arr.push(str.slice(i,i+size))
